@@ -1,5 +1,7 @@
 # ZipVaneFiles
 
+[![CI](https://github.com/Fyp111/ZipVaneFiles/actions/workflows/ci.yml/badge.svg)](https://github.com/Fyp111/ZipVaneFiles/actions/workflows/ci.yml)
+
 可复用的本地文件层：浏览、排序、置顶、存储统计，以及重命名、移动、复制、删除和新建文件夹等文件操作。
 
 ## 定位（先看这里）
