@@ -18,9 +18,9 @@ let package = Package(
     ],
     dependencies: [
         // 多语言运行时：错误文案、类型名与排序标签走 L10n 表。
-        .package(path: "../ZipVaneL10n"),
+        .package(url: "https://github.com/fuyunpeng/ZipVaneL10n.git", from: "0.1.0"),
         // 文件类型知识与格式化：ZipVaneFoundation（不再链接引擎底座 CUnrar/CZlib）。
-        .package(path: "../ZipVaneCore")
+        .package(url: "https://github.com/fuyunpeng/ZipVaneCore.git", from: "0.1.0")
     ],
     targets: [
         .target(
